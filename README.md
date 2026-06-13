@@ -1,5 +1,5 @@
 # InterstellarPropulsion: AI-Designed Warp Drive Analytics Dashboard
-🌌 → Launch Full Interactive Dashboard — Animated starfield, live ECharts, glowing warp physics & galactic exploration maps
+🌌 → [Launch Full Interactive Dashboard Live](https://interstellarpropulsiondeploy.vercel.app/) — Animated starfield, live ECharts, glowing warp physics & galactic exploration maps
 
 ## ⚡ What Is InterstellarPropulsion?
 InterstellarPropulsion is a conceptual AI-engineered warp drive platform that fuses general relativity, quantum field theory, and machine learning to solve what physicists call the greatest engineering challenge in human history: crossing interstellar distances within human timescales. Rather than accelerating a vessel through space (which would require infinite energy approaching the speed of light), the system bends spacetime itself — carrying the ship like a surfer on a wave.
@@ -107,4 +107,4 @@ The fundamental shift InterstellarPropulsion represents is not merely technologi
 
 ---
 
-**🌐 → Explore the Full Interactive Analytics Dashboard Features:** Animated warp tunnel hero · ECharts propulsion timeline · Galaxy exploration scatter plot · AI subsystem allocation chart · Colonization projection charts · Animated warp bubble physics · Glassmorphism UI · Deep space particle effects
+**🌐 → [Explore the Full Interactive Analytics Dashboard Live](https://interstellarpropulsiondeploy.vercel.app/):** Animated warp tunnel hero · ECharts propulsion timeline · Galaxy exploration scatter plot · AI subsystem allocation chart · Colonization projection charts · Animated warp bubble physics · Glassmorphism UI · Deep space particle effects

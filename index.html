@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="InterstellarPropulsion — AI-Designed Warp Drive Technology Dashboard. Explore the evolution, physics, and targets for faster-than-light travel.">
+    <meta property="og:title" content="InterstellarPropulsion Dashboard">
+    <meta property="og:description" content="AI-Designed Warp Drive Analytics Dashboard">
+    <title>InterstellarPropulsion — AI-Designed Warp Drive Analytics Dashboard</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Starfield Background -->
+    <div id="starfield"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="warp-tunnel">
+            <div class="warp-ring"></div>
+            <div class="warp-ring"></div>
+            <div class="warp-ring"></div>
+            <div class="warp-ring"></div>
+            <div class="warp-ring"></div>
+            <div class="warp-ring"></div>
+        </div>
+        <h1 class="hero-title">INTERSTELLAR PROPULSION</h1>
+        <p class="hero-subtitle">AI-Designed Warp Drive Technology</p>
+        <p class="hero-description">
+            Breakthrough faster-than-light propulsion system enabling humanity to explore and colonize the entire galaxy. 
+            Powered by quantum AI optimization and exotic energy manipulation, making the impossible possible.
+        </p>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Technology Overview -->
+        <section class="section">
+            <h2 class="section-title">Technology Overview</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value">1000×</div>
+                    <div class="stat-label">Speed of Light</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">100,000</div>
+                    <div class="stat-label">Light Years Range</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">99.97%</div>
+                    <div class="stat-label">Navigation Precision</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">100%</div>
+                    <div class="stat-label">Galaxy Accessible</div>
+                </div>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3 class="feature-title">Quantum Field Modeler</h3>
+                    <p class="feature-description">AI-optimized warp bubble geometry achieving 340% field efficiency gain through real-time quantum calculations and spacetime manipulation algorithms.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Dark Energy Harvester</h3>
+                    <p class="feature-description">Revolutionary exotic energy extraction system that eliminates the need for negative mass, tapping into quantum vacuum fluctuations.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3 class="feature-title">Neural Bubble Stabilizer</h3>
+                    <p class="feature-description">Prevents catastrophic warp field instability through predictive AI modeling, guaranteeing zero-collapse probability during transit.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🗺️</div>
+                    <h3 class="feature-title">Galactic Cartographer</h3>
+                    <p class="feature-description">Comprehensive star system database with 200,000+ mapped systems, featuring intelligent pathfinding and hazard detection.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌌</div>
+                    <h3 class="feature-title">Spacetime Navigator</h3>
+                    <p class="feature-description">Real-time curvature mapping system achieving 99.97% trajectory precision through gravitational field analysis and correction.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍🚀</div>
+                    <h3 class="feature-title">Crew Safety Monitor</h3>
+                    <p class="feature-description">Advanced Hawking radiation shielding and biological protection ensuring 100% crew survival rate during superluminal travel.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Propulsion Evolution Timeline Chart -->
+        <section class="section">
+            <h2 class="section-title">Propulsion Evolution Timeline</h2>
+            <div class="chart-container">
+                <div id="evolutionChart" class="chart"></div>
+            </div>
+        </section>
+
+        <!-- Charts Grid -->
+        <section class="section">
+            <h2 class="section-title">Performance Analytics</h2>
+            <div class="charts-grid">
+                <div class="chart-container">
+                    <h3 class="chart-title">AI Subsystem Power Allocation</h3>
+                    <div id="subsystemChart" class="chart"></div>
+                </div>
+                <div class="chart-container">
+                    <h3 class="chart-title">Warp Speed Progression</h3>
+                    <div id="speedChart" class="chart"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galaxy Exploration Map -->
+        <section class="section">
+            <h2 class="section-title">Target Star Systems for Colonization</h2>
+            <div class="chart-container">
+                <div id="galaxyChart" class="chart"></div>
+            </div>
+        </section>
+
+        <!-- Colonization Projections -->
+        <section class="section">
+            <h2 class="section-title">Galactic Colonization Projections</h2>
+            <div class="charts-grid">
+                <div class="chart-container">
+                    <h3 class="chart-title">Colonized Systems Growth</h3>
+                    <div id="colonizationChart" class="chart"></div>
+                </div>
+                <div class="chart-container">
+                    <h3 class="chart-title">Energy Requirements Comparison</h3>
+                    <div id="energyChart" class="chart"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Physics Principles -->
+        <section class="section">
+            <h2 class="section-title">Warp Drive Physics Principles</h2>
+            
+            <div class="warp-bubble-container">
+                <div class="spacetime-grid"></div>
+                <div class="warp-bubble"></div>
+            </div>
+
+            <div class="physics-grid">
+                <div class="physics-card">
+                    <h3>Alcubierre Metric Foundation</h3>
+                    <p>The Alcubierre drive manipulates spacetime geometry by contracting space ahead of the spacecraft and expanding it behind. This creates a "warp bubble" that carries the ship at apparent faster-than-light velocities without violating relativity, as the ship itself remains stationary within flat space.</p>
+                    <p><strong>Key Innovation:</strong> Instead of accelerating through space, the bubble warps spacetime itself, circumventing the universal speed limit.</p>
+                </div>
+                <div class="physics-card">
+                    <h3>Exotic Energy Requirements</h3>
+                    <p>Traditional Alcubierre models required exotic matter with negative energy density—amounts exceeding the mass of the observable universe. Recent 2021-2026 research by Bobrick, Martire, and Lentz suggests subluminal warp drives could theoretically use positive energy.</p>
+                    <p><strong>AI Breakthrough:</strong> Quantum field modeling reduces energy requirements by 340% through optimized bubble geometry and dark energy harvesting.</p>
+                </div>
+                <div class="physics-card">
+                    <h3>Warp Field Stability</h3>
+                    <p>2026 research by Buchert and Frackowiak identified "generic instability" in warp fields. The Neural Bubble Stabilizer uses predictive AI to continuously adjust field parameters, preventing catastrophic collapse through real-time spacetime curvature monitoring.</p>
+                    <p><strong>Solution:</strong> Machine learning algorithms predict instabilities microseconds before occurrence, applying corrective field adjustments.</p>
+                </div>
+                <div class="physics-card">
+                    <h3>Hawking Radiation Shielding</h3>
+                    <p>At superluminal velocities, quantum effects generate extreme temperatures from Hawking radiation. Advanced metamaterial shielding and field modulation protect crew and ship systems, maintaining habitable conditions inside the warp bubble.</p>
+                    <p><strong>Protection System:</strong> Multi-layer quantum shields dissipate radiation energy while maintaining structural integrity of the bubble.</p>
+                </div>
+            </div>
+
+            <div class="glass-card" style="margin-top: 2rem;">
+                <h3 style="color: var(--gold); font-family: 'Orbitron', sans-serif; margin-bottom: 1rem;">Technical Specifications</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                    <div>
+                        <p style="color: var(--electric-blue); font-weight: 600;">Warp Bubble Geometry</p>
+                        <p style="color: rgba(255,255,255,0.8);">Toroidal (donut-shaped) configuration optimized by AI for minimal energy consumption</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--electric-blue); font-weight: 600;">Energy Source</p>
+                        <p style="color: rgba(255,255,255,0.8);">Quantum vacuum fluctuation harvesting + dark energy tap</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--electric-blue); font-weight: 600;">Field Generation</p>
+                        <p style="color: rgba(255,255,255,0.8);">High-voltage capacitor rings with exotic matter injection</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--electric-blue); font-weight: 600;">Navigation System</p>
+                        <p style="color: rgba(255,255,255,0.8);">Real-time gravitational field mapping with 99.97% precision</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Timeline -->
+        <section class="section">
+            <h2 class="section-title">Development & Deployment Timeline</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2026-2040</div>
+                        <div class="timeline-title">Phase I: Theoretical Foundation</div>
+                        <div class="timeline-description">Advanced quantum field modeling and AI algorithm development. Validation of positive-energy warp bubble configurations based on Bobrick-Martire framework.</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2040-2070</div>
+                        <div class="timeline-title">Phase II: Prototype Development</div>
+                        <div class="timeline-description">Construction of first laboratory-scale warp field generator. Development of exotic matter production facilities and dark energy harvesting systems.</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2070-2100</div>
+                        <div class="timeline-title">Phase III: First Warp Capable Vessel</div>
+                        <div class="timeline-description">Launch of prototype warp drive achieving 5× light speed. Initial unmanned missions to Alpha Centauri and nearby star systems for validation.</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2100-2150</div>
+                        <div class="timeline-title">Phase IV: AI Optimization Era</div>
+                        <div class="timeline-description">Integration of advanced AI systems achieving 100× light speed capability. Establishment of first interstellar colonies within 500 light-year radius.</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2150-2200</div>
+                        <div class="timeline-title">Phase V: Galactic Expansion</div>
+                        <div class="timeline-description">Full deployment of InterstellarPropulsion technology at 1000× light speed. Mass colonization initiative begins with 47+ established colonies and 840 systems by 2200.</div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2200+</div>
+                        <div class="timeline-title">Phase VI: Complete Galaxy Accessibility</div>
+                        <div class="timeline-description">68% of Milky Way explored. 180 billion humans living across 840 star systems. Fleet of 650,000 warp-capable vessels enabling seamless galactic civilization.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>

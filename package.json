@@ -1,0 +1,27 @@
+{
+  "name": "interstellarpropulsion",
+  "version": "1.0.0",
+  "description": "InterstellarPropulsion: AI-Designed Warp Drive Analytics Dashboard\r 🌌 → Launch Full Interactive Dashboard — Animated starfield, live ECharts, glowing warp physics & galactic exploration maps",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gyan1201/InterstellarPropulsion.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gyan1201/InterstellarPropulsion/issues"
+  },
+  "homepage": "https://github.com/gyan1201/InterstellarPropulsion#readme",
+  "devDependencies": {
+    "vite": "^8.0.16"
+  },
+  "dependencies": {
+    "echarts": "^6.1.0"
+  }
+}
